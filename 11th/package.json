@@ -1,0 +1,35 @@
+{
+  "name": "11th",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
+
+ {
+  "scripts": {
+    "start": "node script.js",
+    "dev": "nodemon script.js"
+  }
+}
+
+{
+  "name": "Affan",
+  "course": "Backend Development",
+  "age": 16
+}
+
+{
+  "message": "Student Created Successfully",
+  "data": {
+    "name": "Affan",
+    "course": "Backend Development",
+    "age": 16
+  }
+}
